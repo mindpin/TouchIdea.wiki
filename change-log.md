@@ -1,3 +1,8 @@
+### 综合
+- 更新了 lily 的引用版本
+- 将原来的 ui.coffee 改名为 ui0.coffee，并创建了新的 ui.coffee. 所有宋亮检查和调整过的 js 都会移入新的 ui.coffee.
+- 将页面上的很多要素提取成了 cell, 便于复用
+
 ### 议题大厅
 - 修改了 index.html.haml .topbar 部分的链接写法
 - 将 /votes/lucky 改成只允许 GET 访问
